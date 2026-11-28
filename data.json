@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T15:37:47.701074+07:00",
+  "last_updated": "2026-11-29T00:17:49.970100+07:00",
   "usdidr": {
     "value": 18378,
     "unit": "IDR",
@@ -29,8 +29,8 @@
     "usdidr": "ok",
     "ihsg": "ok",
     "crude_oil": "ok",
-    "cds_5y": "error: 503 Server Error: Backend fetch failed for url: https://www.worldgovernmentbonds.com/cds-country/indonesia/",
-    "bond_1y": "error: 503 Server Error: Backend fetch failed for url: https://www.worldgovernmentbonds.com/country/indonesia/",
-    "bond_5y": "error: 503 Server Error: Backend fetch failed for url: https://www.worldgovernmentbonds.com/country/indonesia/"
+    "cds_5y": "error: 404 Client Error: Not Found for url: https://www.worldgovernmentbonds.com/cds-country/indonesia/",
+    "bond_1y": "error: Tidak menemukan baris yield 1Y/5Y (struktur tabel mungkin berubah)",
+    "bond_5y": "error: Tidak menemukan baris yield 1Y/5Y (struktur tabel mungkin berubah)"
   }
 }
