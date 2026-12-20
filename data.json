@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T19:54:14.427752+07:00",
+  "last_updated": "2026-12-20T12:50:02.237766+07:00",
   "usdidr": {
     "value": 18420,
     "unit": "IDR",
@@ -15,8 +15,8 @@
   },
   "crude_oil": {
     "value": 80.69,
-    "previous_close": 77.52,
-    "change_pct": 4.09,
+    "previous_close": 76.08,
+    "change_pct": 6.06,
     "currency": "USD",
     "source": "yahoo_finance",
     "type": "WTI Crude Oil Futures",
