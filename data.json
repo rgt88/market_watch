@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-23T21:35:11.780898+07:00",
+  "last_updated": "2026-12-24T13:58:06.626925+07:00",
   "usdidr": {
-    "value": 18430,
+    "value": 18426,
     "unit": "IDR",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "source": "frankfurter.dev"
   },
   "ihsg": {
@@ -14,9 +14,9 @@
     "source": "yahoo_finance"
   },
   "crude_oil": {
-    "value": 81.36,
+    "value": 80.8,
     "previous_close": 81.25,
-    "change_pct": 0.14,
+    "change_pct": -0.55,
     "currency": "USD",
     "source": "yahoo_finance",
     "type": "WTI Crude Oil Futures",
